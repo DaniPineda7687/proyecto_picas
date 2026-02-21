@@ -1,0 +1,47 @@
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv
+venv/
+ENV/
+env/
+
+# Testing
+.pytest_cache
+.coverage
+htmlcov/
+.tox/
+*.cover
+
+# Git
+.git
+.gitignore
+.github
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Cache
+.ruff_cache/
+.mypy_cache/
+
+# Database files (for local development)
+*.db
+db-data/
+
+# Documentation
+*.md
+!README.md
+
+# Other
+.DS_Store
+.pylintrc

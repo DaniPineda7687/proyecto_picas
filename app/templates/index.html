@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Picas y Fijas - Proyecto Final</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section id="menuView" class="card">
+        <h1>Picas y Fijas</h1>
+        <p class="subtitle">Adivina el número secreto de 4 cifras sin repetir dígitos.</p>
+        <label for="playerNameInput">Tu nombre</label>
+        <input id="playerNameInput" type="text" maxlength="100" placeholder="Ej: Ana" />
+
+        <div class="actions">
+          <button id="playSoloButton">Jugar contra la máquina</button>
+          <button id="createRoomButton">Crear sala con amigo</button>
+        </div>
+
+        <div class="join-box">
+          <label for="joinRoomInput">Unirse por código (8 dígitos)</label>
+          <input id="joinRoomInput" type="text" maxlength="8" placeholder="00001234" />
+          <button id="joinRoomButton">Unirse a sala</button>
+        </div>
+      </section>
+
+      <section id="soloView" class="card hidden">
+        <h2>Modo Solo</h2>
+        <p id="soloAttemptsInfo">Intentos restantes: 10</p>
+        <label for="soloGuessInput">Tu intento</label>
+        <input id="soloGuessInput" type="text" maxlength="4" placeholder="1234" />
+        <button id="soloGuessButton">Probar número</button>
+        <p id="soloStatus"></p>
+        <ul id="soloHistory" class="history"></ul>
+        <button id="soloBackButton" class="secondary">Volver al menú</button>
+      </section>
+
+      <section id="roomView" class="card hidden">
+        <h2>Sala PvP</h2>
+        <p id="roomCodeLabel">Sala:</p>
+        <p id="roomPlayersLabel">Jugadores:</p>
+        <p id="roomTurnLabel"></p>
+        <p id="roomStatus"></p>
+
+        <div id="secretSetupBox">
+          <label for="secretInput">Tu número secreto</label>
+          <input id="secretInput" type="text" maxlength="4" placeholder="1234" />
+          <button id="setSecretButton">Guardar secreto</button>
+        </div>
+
+        <div id="roomGuessBox" class="hidden">
+          <label for="roomGuessInput">Tu intento</label>
+          <input id="roomGuessInput" type="text" maxlength="4" placeholder="1234" />
+          <button id="roomGuessButton">Adivinar</button>
+        </div>
+
+        <ul id="roomHistory" class="history"></ul>
+
+        <div class="actions">
+          <button id="restartRoomButton" class="hidden">Volver a jugar en esta sala</button>
+          <button id="roomBackButton" class="secondary">Salir al menú</button>
+        </div>
+      </section>
+
+      <p id="globalMessage" class="global-msg"></p>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

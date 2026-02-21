@@ -1,0 +1,21 @@
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+*.pyc
+*.db
+games.db
+
+# Docker volumes
+db-data/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Cache
+.ruff_cache/

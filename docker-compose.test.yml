@@ -1,0 +1,10 @@
+services:
+  webapp-test:
+    build:
+      context: .
+      target: test
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:///./test.db
+    volumes:
+      - .:/app
+    command: pytest tests/ -v --cov=app --cov-report=html

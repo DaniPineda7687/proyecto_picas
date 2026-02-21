@@ -1,0 +1,16 @@
+[MASTER]
+ignore=tests,e2e
+
+[MESSAGES CONTROL]
+disable=
+    missing-module-docstring,
+    missing-function-docstring,
+    missing-class-docstring,
+    too-few-public-methods,
+    too-many-arguments,
+    too-many-locals,
+    too-many-branches,
+    duplicate-code
+
+[FORMAT]
+max-line-length=100
